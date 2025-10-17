@@ -63,6 +63,11 @@
                 flex: 0 0 50%;
             }
         }
+        @media (min-width: 1024px) {
+            .testimonial-card {
+                flex: 0 0 33.3333%;
+            }
+        }
 
         /* FAQ Accordion Icon Transition */
         .accordion-icon {
@@ -70,6 +75,21 @@
         }
         .accordion-item.open .accordion-icon {
             transform: rotate(45deg);
+        }
+        
+        /* Gemini Loader */
+        .loader {
+            width: 50px;
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background: 
+                radial-gradient(farthest-side,#D16624 94%,#0000) top/8px 8px no-repeat,
+                conic-gradient(#0000 30%,#D16624);
+            -webkit-mask: radial-gradient(farthest-side,#0000 calc(100% - 8px),#000 0);
+            animation: l13 1s infinite linear;
+        }
+        @keyframes l13{ 
+            100%{transform: rotate(1turn)}
         }
     </style>
 </head>
@@ -81,19 +101,19 @@
             <div class="flex items-center justify-between">
                 <!-- Logo -->
                 <a href="#" class="text-xl font-bold text-slate-800">
-                    Vanessa Pimentel <span class="text-blue-600">Nutri</span>
+                    Vanessa Pimentel <span style="color: #D16624;">Nutri</span>
                 </a>
                 
                 <!-- Desktop Links -->
                 <nav class="hidden md:flex items-center space-x-8">
-                    <a href="#reconecte" class="text-slate-600 hover:text-blue-600 transition-colors">O Programa</a>
-                    <a href="#sobre" class="text-slate-600 hover:text-blue-600 transition-colors">Sobre a Nutri</a>
-                    <a href="#testimonials" class="text-slate-600 hover:text-blue-600 transition-colors">Depoimentos</a>
-                    <a href="#faq" class="text-slate-600 hover:text-blue-600 transition-colors">Dúvidas</a>
+                    <a href="#reconecte" class="text-slate-600 hover:text-[#D16624] transition-colors">O Programa</a>
+                    <a href="#sobre" class="text-slate-600 hover:text-[#D16624] transition-colors">Sobre a Nutri</a>
+                    <a href="#testimonials" class="text-slate-600 hover:text-[#D16624] transition-colors">Depoimentos</a>
+                    <a href="#faq" class="text-slate-600 hover:text-[#D16624] transition-colors">Dúvidas</a>
                 </nav>
 
                 <!-- CTA Button -->
-                <a href="#o-que-voce-recebe" class="hidden md:inline-block bg-blue-600 text-white font-semibold px-5 py-2.5 rounded-lg shadow-sm hover:bg-blue-700 transition-all duration-300 transform hover:scale-105">
+                <a href="#o-que-voce-recebe" class="hidden md:inline-block bg-[#D16624] text-white font-semibold px-5 py-2.5 rounded-lg shadow-sm hover:bg-[#b8561f] transition-all duration-300 transform hover:scale-105">
                     Quero me Reconectar
                 </a>
 
@@ -105,11 +125,11 @@
         </div>
         <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
-             <a href="#reconecte" class="block py-2 text-slate-600 hover:text-blue-600">O Programa</a>
-             <a href="#sobre" class="block py-2 text-slate-600 hover:text-blue-600">Sobre a Nutri</a>
-             <a href="#testimonials" class="block py-2 text-slate-600 hover:text-blue-600">Depoimentos</a>
-             <a href="#faq" class="text-slate-600 hover:text-blue-600">Dúvidas</a>
-             <a href="#o-que-voce-recebe" class="block mt-4 w-full text-center bg-blue-600 text-white font-semibold px-5 py-2.5 rounded-lg shadow-sm hover:bg-blue-700">Quero me Reconectar</a>
+             <a href="#reconecte" class="block py-2 text-slate-600 hover:text-[#D16624]">O Programa</a>
+             <a href="#sobre" class="block py-2 text-slate-600 hover:text-[#D16624]">Sobre a Nutri</a>
+             <a href="#testimonials" class="block py-2 text-slate-600 hover:text-[#D16624]">Depoimentos</a>
+             <a href="#faq" class="block py-2 text-slate-600 hover:text-[#D16624]">Dúvidas</a>
+             <a href="#o-que-voce-recebe" class="block mt-4 w-full text-center bg-[#D16624] text-white font-semibold px-5 py-2.5 rounded-lg shadow-sm hover:bg-[#b8561f]">Quero me Reconectar</a>
         </div>
     </header>
 
@@ -118,7 +138,7 @@
         <section class="animated-gradient pt-32 pb-20 lg:pt-40 lg:pb-24 relative">
             <div class="container mx-auto px-6 text-center">
                  <div class="fade-in-section">
-                    <p class="inline-block"><mark class="font-semibold text-blue-800 bg-blue-200/60 px-2 rounded">Um papo sério com mulheres que se sentem reféns do próprio intestino</mark></p>
+                    <p class="inline-block"><mark class="font-semibold text-[#9A4613] bg-[#D16624]/20 px-2 rounded">Um papo sério com mulheres que se sentem reféns do próprio intestino</mark></p>
                     <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight mt-4">
                         Quando o corpo não obedece, você perde a sua liberdade.
                     </h1>
@@ -130,20 +150,20 @@
                     </p>
                 </div>
             </div>
-            <!-- Reconnect Symbol Separator -->
+            <!-- Scroll Down Arrow Separator -->
             <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-10">
                 <div class="bg-white p-3 rounded-full shadow-lg border border-slate-200/80">
-                    <img src="tea-cup.png" alt="Símbolo de uma chávena de chá" class="w-8 h-8">
+                    <svg class="w-8 h-8 text-[#D16624]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
                 </div>
             </div>
         </section>
 
         <!-- 2. Amplify Pain Section -->
-        <section class="pt-24 pb-20 lg:pt-32 lg:pb-28 bg-white">
+        <section class="pt-24 pb-20 lg:pt-32 lg:pb-28 bg-white relative">
             <div class="container mx-auto px-6">
                 <div class="grid lg:grid-cols-2 gap-12 items-center">
                     <div class="fade-in-section">
-                        <h2 class="text-3xl lg:text-4xl font-bold text-slate-900"><span class="text-blue-600">A sua dor é invisível.</span> Por isso, poucos conseguem vê-la.</h2>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-slate-900"><span style="color: #D16624;">A sua dor é invisível.</span> Por isso, poucos conseguem vê-la.</h2>
                         <p class="mt-6 text-lg text-slate-600 space-y-4">
                            <span>Ela “não aparece” em exames convencionais. Mas você sente. Todo santo dia. Não é só uma barriga inchada. São planos que desmoronam depois de cada garfada. Tudo por medo de comer e passar mal.</span>
                            <span class="block mt-4">É um corpo pedindo socorro. E ninguém ouvindo.</span>
@@ -154,21 +174,27 @@
                         </p>
                     </div>
                      <div class="flex justify-center fade-in-section" style="transition-delay: 200ms;">
-                        <img src="https://placehold.co/512x512/e2e8f0/64748b?text=Substituir+Imagem" alt="[Imagem de uma mulher com as mãos suavemente sobre a barriga, demonstrando desconforto]" class="rounded-2xl shadow-xl w-full max-w-md object-cover">
+                        <img src="https://placehold.co/512x512/e2e8f0/64748b?text=Inserir+Imagem+Aqui" alt="[Imagem de uma mulher com as mãos a segurar a barriga, a demonstrar desconforto]" class="rounded-2xl shadow-xl w-full max-w-md object-cover">
                     </div>
                 </div>
                 <div class="text-center mt-16 fade-in-section">
-                     <p class="text-xl text-slate-700 max-w-3xl mx-auto">Eu sei disso porque já atendi muitas mulheres exatamente assim. Foi por elas que eu criei o programa <span class="font-bold text-blue-600">ReConecte</span>. Um caminho exclusivo pra quem cansou de tentar sozinha.</p>
+                     <p class="text-xl text-slate-700 max-w-3xl mx-auto">Eu sei disso porque já atendi muitas mulheres exatamente assim. Foi por elas que eu criei o programa <span class="font-bold" style="color: #D16624;">ReConecte</span>. Um caminho exclusivo pra quem cansou de tentar sozinha.</p>
                      <p class="text-xl text-slate-700 max-w-3xl mx-auto mt-4">Se você se identifica com o que falei até aqui e deseja que o seu corpo pare de te sabotar e volte a ser um amigo de confiança, toque no botão a seguir.</p>
-                     <a href="#o-que-voce-recebe" class="mt-8 inline-block bg-blue-600 text-white font-semibold px-8 py-4 rounded-lg shadow-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105">
+                     <a href="#o-que-voce-recebe" class="mt-8 inline-block bg-[#D16624] text-white font-semibold px-8 py-4 rounded-lg shadow-lg hover:bg-[#b8561f] transition-all duration-300 transform hover:scale-105">
                         Quero fazer as pazes com meu intestino
                     </a>
+                </div>
+            </div>
+             <!-- Scroll Down Arrow Separator -->
+            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-10">
+                <div class="bg-white p-3 rounded-full shadow-lg border border-slate-200/80">
+                    <svg class="w-8 h-8 text-[#D16624]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
                 </div>
             </div>
         </section>
         
         <!-- 3. Who is it for? Section -->
-        <section id="reconecte" class="py-20 lg:py-28">
+        <section id="reconecte" class="py-20 lg:py-28 relative">
             <div class="container mx-auto px-6">
                  <div class="text-center fade-in-section">
                     <h2 class="text-3xl lg:text-4xl font-bold text-slate-900 leading-snug">Mais que um intestino inflamado. <br>É uma vida inteira sendo afetada.</h2>
@@ -177,10 +203,10 @@
                     <div class="space-y-4 text-slate-700">
                         <p class="font-semibold text-slate-800">Se você:</p>
                         <ul class="space-y-2">
-                            <li class="flex items-start"><span class="text-blue-500 mr-3 mt-1">✔️</span><span>Acorda com a barriga ok, mas termina o dia parecendo grávida.</span></li>
-                            <li class="flex items-start"><span class="text-blue-500 mr-3 mt-1">✔️</span><span>Evita sair ou usar roupas que gosta, por vergonha do inchaço.</span></li>
-                            <li class="flex items-start"><span class="text-blue-500 mr-3 mt-1">✔️</span><span>Já tentou dietas, remédios e nada funcionou de verdade.</span></li>
-                            <li class="flex items-start"><span class="text-blue-500 mr-3 mt-1">✔️</span><span>Já recebeu diagnósticos como SIBO, SII, gastrite ou refluxo.</span></li>
+                            <li class="flex items-start"><span class="text-[#D16624] mr-3 mt-1">✔️</span><span>Acorda com a barriga ok, mas termina o dia parecendo grávida.</span></li>
+                            <li class="flex items-start"><span class="text-[#D16624] mr-3 mt-1">✔️</span><span>Evita sair ou usar roupas que gosta, por vergonha do inchaço.</span></li>
+                            <li class="flex items-start"><span class="text-[#D16624] mr-3 mt-1">✔️</span><span>Já tentou dietas, remédios e nada funcionou de verdade.</span></li>
+                            <li class="flex items-start"><span class="text-[#D16624] mr-3 mt-1">✔️</span><span>Já recebeu diagnósticos como SIBO, SII, gastrite ou refluxo.</span></li>
                         </ul>
                     </div>
                      <div class="space-y-4 text-slate-700">
@@ -200,18 +226,24 @@
                     </a>
                 </div>
             </div>
+             <!-- Scroll Down Arrow Separator -->
+            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-10">
+                <div class="bg-white p-3 rounded-full shadow-lg border border-slate-200/80">
+                    <svg class="w-8 h-8 text-[#D16624]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+            </div>
         </section>
 
         <!-- 4. About Vanessa Section -->
-        <section id="sobre" class="py-20 lg:py-28 bg-white">
+        <section id="sobre" class="py-20 lg:py-28 bg-white relative">
             <div class="container mx-auto px-6">
                 <div class="grid lg:grid-cols-2 gap-12 items-center">
                     <div class="flex justify-center fade-in-section">
-                        <img src="https://placehold.co/448x576/e2e8f0/64748b?text=Foto+da+Vanessa" alt="[Foto profissional de Vanessa Pimentel]" class="rounded-2xl shadow-xl w-full max-w-sm object-cover transform lg:-rotate-3 hover:rotate-0 transition-transform duration-500">
+                        <img src="https://placehold.co/448x576/e2e8f0/64748b?text=Inserir+Foto+da+Vanessa" alt="[Foto profissional de Vanessa Pimentel]" class="rounded-2xl shadow-xl w-full max-w-sm object-cover transform lg:-rotate-3 hover:rotate-0 transition-transform duration-500">
                     </div>
                     <div class="fade-in-section">
                         <h2 class="text-3xl lg:text-4xl font-bold text-slate-900">Olá, eu sou a Vanessa Pimentel.</h2>
-                         <p class="mt-2 text-lg font-semibold text-blue-600">Nutricionista especializada em saúde gastrointestinal e longevidade.</p>
+                         <p class="mt-2 text-lg font-semibold text-[#D16624]">Nutricionista especializada em saúde gastrointestinal e longevidade.</p>
                         <p class="mt-6 text-lg text-slate-600 space-y-4">
                            <span>Nos últimos anos, acompanhei centenas de mulheres que já tinham tentado de tudo. Todas com algo em comum: uma dor invisível, crônica e desacreditada. E um desejo silencioso: voltar a confiar no próprio corpo.</span>
                            <span class="block mt-4">Muitas chegaram até mim exaustas, porque o que tentavam até então só camuflava os sintomas. A raiz do problema seguia lá, pois ninguém tinha parado para investigar de verdade.</span>
@@ -219,16 +251,23 @@
                          <p class="mt-6 text-lg text-slate-600 font-semibold">
                            Foi por isso que criei o ReConecte. Não é fórmula mágica. É escuta, direção e acompanhamento real.
                         </p>
-                         <a href="#o-que-voce-recebe" class="mt-8 inline-block bg-blue-600 text-white font-semibold px-8 py-4 rounded-lg shadow-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105">
+                        <p class="mt-6 text-lg text-slate-600">Para entrar no Reconecte, clique no botão a seguir.</p>
+                         <a href="#o-que-voce-recebe" class="mt-8 inline-block bg-[#D16624] text-white font-semibold px-8 py-4 rounded-lg shadow-lg hover:bg-[#b8561f] transition-all duration-300 transform hover:scale-105">
                             Quero recuperar minha liberdade
                         </a>
                     </div>
                 </div>
             </div>
+             <!-- Scroll Down Arrow Separator -->
+            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-10">
+                <div class="bg-white p-3 rounded-full shadow-lg border border-slate-200/80">
+                    <svg class="w-8 h-8 text-[#D16624]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+            </div>
         </section>
 
          <!-- 5. The ReConecte Program Section -->
-        <section id="o-que-voce-recebe" class="py-20 lg:py-28">
+        <section id="o-que-voce-recebe" class="py-20 lg:py-28 relative">
             <div class="container mx-auto px-6">
                 <div class="text-center fade-in-section">
                     <h2 class="text-3xl lg:text-4xl font-bold text-slate-900">Por que o nome ReConecte?</h2>
@@ -238,25 +277,32 @@
                 <div class="mt-16 max-w-5xl mx-auto bg-white p-8 lg:p-12 rounded-2xl shadow-lg border border-slate-200/60 fade-in-section">
                     <h3 class="text-2xl font-bold text-center text-slate-900">O que você recebe ao entrar no ReConecte:</h3>
                     <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8 text-slate-700">
-                        <p class="flex items-start"><span class="flex-shrink-0 bg-blue-100 text-blue-600 rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg></span><span><strong>3 consultas online completas</strong> para avaliar sua história, sintomas e rotina.</span></p>
-                        <p class="flex items-start"><span class="flex-shrink-0 bg-blue-100 text-blue-600 rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg></span><span><strong>Análise de exames com olhar funcional</strong>, para entender a causa real dos sintomas.</span></p>
-                        <p class="flex items-start"><span class="flex-shrink-0 bg-blue-100 text-blue-600 rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" /></svg></span><span><strong>Plano alimentar personalizado</strong>, baseado no que o seu corpo realmente precisa.</span></p>
-                        <p class="flex items-start"><span class="flex-shrink-0 bg-blue-100 text-blue-600 rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg></span><span><strong>6 meses de suporte direto no WhatsApp</strong> para ajustes, respostas e apoio real.</span></p>
-                        <p class="flex items-start"><span class="flex-shrink-0 bg-blue-100 text-blue-600 rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M14 10H3v4h11v5l7-7-7-7v5z" /></svg></span><span><strong>Indicação de suplementos, se necessário,</strong> com critério e propósito.</span></p>
-                        <p class="flex items-start"><span class="flex-shrink-0 bg-blue-100 text-blue-600 rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2z" /></svg></span><span><strong>Recibo para reembolso</strong>, se seu plano de saúde oferecer essa cobertura.</span></p>
+                        <p class="flex items-start"><span class="flex-shrink-0 bg-[#D16624]/10 text-[#D16624] rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg></span><span><strong>3 consultas online completas</strong> para avaliar sua história, sintomas e rotina.</span></p>
+                        <p class="flex items-start"><span class="flex-shrink-0 bg-[#D16624]/10 text-[#D16624] rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg></span><span><strong>Análise de exames com olhar funcional</strong>, para entender a causa real dos sintomas.</span></p>
+                        <p class="flex items-start"><span class="flex-shrink-0 bg-[#D16624]/10 text-[#D16624] rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" /></svg></span><span><strong>Plano alimentar personalizado</strong>, baseado no que o seu corpo realmente precisa.</span></p>
+                        <p class="flex items-start"><span class="flex-shrink-0 bg-[#D16624]/10 text-[#D16624] rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg></span><span><strong>6 meses de suporte direto no WhatsApp</strong> para ajustes, respostas e apoio real.</span></p>
+                        <p class="flex items-start"><span class="flex-shrink-0 bg-[#D16624]/10 text-[#D16624] rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M14 10H3v4h11v5l7-7-7-7v5z" /></svg></span><span><strong>Indicação de suplementos, se necessário,</strong> com critério e propósito.</span></p>
+                        <p class="flex items-start"><span class="flex-shrink-0 bg-[#D16624]/10 text-[#D16624] rounded-full p-2 mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2z" /></svg></span><span><strong>Recibo para reembolso</strong>, se seu plano de saúde oferecer essa cobertura.</span></p>
                     </div>
                     <p class="text-center mt-10 text-lg text-slate-600 italic">Minha função é escutar dois pedidos de socorro: o seu e do seu intestino,<br> e fazer uma ponte saudável entre vocês.</p>
                     <div class="text-center mt-8">
-                         <a href="#oferta" class="inline-block bg-blue-600 text-white font-semibold px-8 py-4 rounded-lg shadow-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105">
+                         <p class="mb-4 text-slate-700">Pra tratar a causa e não só os sintomas, aperte o botão a seguir.</p>
+                         <a href="#oferta" class="inline-block bg-[#D16624] text-white font-semibold px-8 py-4 rounded-lg shadow-lg hover:bg-[#b8561f] transition-all duration-300 transform hover:scale-105">
                             Topo fazer as pazes com meu intestino
                         </a>
                     </div>
                 </div>
             </div>
+             <!-- Scroll Down Arrow Separator -->
+            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-10">
+                <div class="bg-white p-3 rounded-full shadow-lg border border-slate-200/80">
+                    <svg class="w-8 h-8 text-[#D16624]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+            </div>
         </section>
 
         <!-- 6. Testimonials Section -->
-        <section id="testimonials" class="py-20 lg:py-28 bg-white">
+        <section id="testimonials" class="py-20 lg:py-28 bg-white relative">
             <div class="container mx-auto px-6">
                 <div class="text-center fade-in-section">
                     <h2 class="text-3xl lg:text-4xl font-bold text-slate-900">Elas decidiram tentar diferente.</h2>
@@ -268,11 +314,11 @@
                         <!-- Testimonial 1 -->
                         <div class="testimonial-card p-4">
                             <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200/60 h-full flex flex-col justify-between">
-                                <blockquote class="text-lg text-slate-700">“Estou muito melhor! Ainda não consigo a dieta como deveria! Mas <strong>não tenho mais nenhum sintoma e intestino funcionando perfeitamente!</strong> Tenho ido a academia quase todos os dias. Muito obrigada! A barriga não está mais inchada! Emagreci 2 quilos!”</blockquote>
+                                <blockquote class="text-lg text-slate-700">“Amore..., estou outra pessoa. Meu ‘tudo’ <mark class="font-semibold text-[#9A4613] bg-[#D16624]/20 px-1 rounded">melhorou</mark> mas conseguir funcionar minha digestão e intestino mudou tuuuuudo, principalmente <mark class="font-semibold text-[#9A4613] bg-[#D16624]/20 px-1 rounded">meu amor próprio</mark>, obrigada 🙏”</blockquote>
                                 <div class="mt-6 flex items-center">
-                                    <img src="https://placehold.co/48x48/e2e8f0/64748b?text=A" alt="Avatar de Ana" class="w-12 h-12 rounded-full object-cover">
+                                    <img src="https://placehold.co/48x48/e2e8f0/64748b?text=B" alt="Avatar de Bere" class="w-12 h-12 rounded-full object-cover">
                                     <div class="ml-4">
-                                        <p class="font-semibold text-slate-800">Ana</p>
+                                        <p class="font-semibold text-slate-800">Bere</p>
                                         <p class="text-slate-500">Paciente ReConecte</p>
                                     </div>
                                 </div>
@@ -281,17 +327,55 @@
                         <!-- Testimonial 2 -->
                         <div class="testimonial-card p-4">
                              <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200/60 h-full flex flex-col justify-between">
-                                <blockquote class="text-lg text-slate-700">“Estou muito satisfeita com meus resultados. Principalmente, porque <strong>Vanessa conseguiu descobrir o que me fazia mal</strong>. E a cada dia estamos juntas buscando melhoria em todo o conjunto, tanto interno quanto externamente. Indico para todo mundo!”</blockquote>
+                                <blockquote class="text-lg text-slate-700">“Estou muito satisfeita com os resultados que venho conseguindo! <mark class="font-semibold text-[#9A4613] bg-[#D16624]/20 px-1 rounded">Tenho feito cocô regularmente e, portanto, não sinto estufada</mark> e me livrei daquele desconforto do peso abdominal. Inédito: <mark class="font-semibold text-[#9A4613] bg-[#D16624]/20 px-1 rounded">consegui fazer cocô em um banheiro público!</mark> Libertação não ter medo da vontade de fazer o número 2 fora de casa!”</blockquote>
                                 <div class="mt-6 flex items-center">
-                                    <img src="https://placehold.co/48x48/e2e8f0/64748b?text=L" alt="Avatar de Lorena" class="w-12 h-12 rounded-full object-cover">
+                                    <img src="https://placehold.co/48x48/e2e8f0/64748b?text=P" alt="Avatar de Paciente" class="w-12 h-12 rounded-full object-cover">
                                     <div class="ml-4">
-                                        <p class="font-semibold text-slate-800">Lorena Nunes</p>
+                                        <p class="font-semibold text-slate-800">Paciente Satisfeita</p>
                                         <p class="text-slate-500">Paciente ReConecte</p>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                         <!-- Add more testimonials here if needed -->
+                         <!-- Testimonial 3 -->
+                        <div class="testimonial-card p-4">
+                             <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200/60 h-full flex flex-col justify-between">
+                                <blockquote class="text-lg text-slate-700">“Preciso ter paciência mesmo... Mas já estou BEM melhor. Incrível! <mark class="font-semibold text-[#9A4613] bg-[#D16624]/20 px-1 rounded">Indo no banheiro todos os dias 🚀😂 Estou praticamente zerada dos sintomas, me sentindo até mais feliz!</mark>”</blockquote>
+                                <div class="mt-6 flex items-center">
+                                    <img src="https://placehold.co/48x48/e2e8f0/64748b?text=G" alt="Avatar de Gabi" class="w-12 h-12 rounded-full object-cover">
+                                    <div class="ml-4">
+                                        <p class="font-semibold text-slate-800">Gabi</p>
+                                        <p class="text-slate-500">Paciente ReConecte</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 4 -->
+                        <div class="testimonial-card p-4">
+                            <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200/60 h-full flex flex-col justify-between">
+                               <blockquote class="text-lg text-slate-700">“Vanessa é uma excelente profissional em todos os aspectos, mas os 2 principais pontos são: 1) Conhecimento técnico muito aprofundado e além da média de profissionais do mercado; 2) <mark class="font-semibold text-[#9A4613] bg-[#D16624]/20 px-1 rounded">Atendimento com clareza e sempre a disposição para instruir e tirar dúvidas a qualquer momento.</mark> Indico de olhos fechados!”</blockquote>
+                               <div class="mt-6 flex items-center">
+                                   <img src="https://placehold.co/48x48/e2e8f0/64748b?text=B" alt="Avatar de Bia Santos" class="w-12 h-12 rounded-full object-cover">
+                                   <div class="ml-4">
+                                       <p class="font-semibold text-slate-800">Bia Santos</p>
+                                       <p class="text-slate-500">Avaliação no Google</p>
+                                   </div>
+                               </div>
+                           </div>
+                       </div>
+                       <!-- Testimonial 5 -->
+                       <div class="testimonial-card p-4">
+                           <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200/60 h-full flex flex-col justify-between">
+                              <blockquote class="text-lg text-slate-700">“Oi Vanessa! Vim falar que a dieta está dando certo 🙏”</blockquote>
+                              <div class="mt-6 flex items-center">
+                                  <img src="https://placehold.co/48x48/e2e8f0/64748b?text=P" alt="Avatar de Paciente" class="w-12 h-12 rounded-full object-cover">
+                                  <div class="ml-4">
+                                      <p class="font-semibold text-slate-800">Bye Bye Inchaço</p>
+                                      <p class="text-slate-500">Paciente ReConecte</p>
+                                  </div>
+                              </div>
+                          </div>
+                      </div>
                     </div>
                 </div>
                 <!-- Slider Controls -->
@@ -303,11 +387,24 @@
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
                 </div>
+
+                <div class="text-center mt-12 fade-in-section">
+                    <p class="text-xl text-slate-700 max-w-2xl mx-auto">Pra fazer parte de um grupo que quer se sentir bem com o próprio corpo. Aperte o botão a seguir.</p>
+                    <a href="#oferta" class="mt-8 inline-block bg-[#D16624] text-white font-semibold px-8 py-4 rounded-lg shadow-lg hover:bg-[#b8561f] transition-all duration-300 transform hover:scale-105">
+                        QUERO ME RECONECTAR
+                    </a>
+                </div>
+            </div>
+             <!-- Scroll Down Arrow Separator -->
+            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-10">
+                <div class="bg-white p-3 rounded-full shadow-lg border border-slate-200/80">
+                    <svg class="w-8 h-8 text-[#D16624]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
             </div>
         </section>
         
         <!-- 7. Offer Section -->
-        <section id="oferta" class="animated-gradient py-20 lg:py-28">
+        <section id="oferta" class="animated-gradient py-20 lg:py-28 relative">
             <div class="container mx-auto px-6 max-w-4xl text-center fade-in-section">
                 <h2 class="text-3xl lg:text-4xl font-bold text-slate-900">Veja agora como funciona o investimento.</h2>
                 <p class="mt-4 text-lg text-slate-600">O ReConecte é um caminho para tornar essa reconexão possível e mais acessível do que uma sequência de consultas avulsas.</p>
@@ -319,8 +416,8 @@
                         <p class="mt-6 text-4xl font-bold text-slate-800">R$ 550</p>
                         <p class="text-slate-500 mt-1">+ 30 dias de suporte</p>
                     </div>
-                     <div class="bg-blue-600 text-white p-8 rounded-2xl border-2 border-blue-700 shadow-2xl transform scale-105">
-                        <p class="text-xs font-bold uppercase tracking-wider bg-white text-blue-600 inline-block px-3 py-1 rounded-full">Recomendado</p>
+                     <div class="bg-[#D16624] text-white p-8 rounded-2xl border-2 border-[#b8561f] shadow-2xl transform scale-105">
+                        <p class="text-xs font-bold uppercase tracking-wider bg-white text-[#D16624] inline-block px-3 py-1 rounded-full">Recomendado</p>
                         <h3 class="text-xl font-bold mt-3">Programa ReConecte</h3>
                         <p class="mt-2 opacity-80">O acompanhamento completo de 6 meses.</p>
                         <p class="mt-6 text-4xl font-bold">2x de R$ 750,00</p>
@@ -332,6 +429,12 @@
                  <a href="https://wa.me/5511980774485?text=Oi%2C%20quero%20falar%20do%20reconecte." class="mt-8 inline-block bg-slate-800 text-white font-semibold px-10 py-5 rounded-lg shadow-lg hover:bg-slate-900 transition-all duration-300 transform hover:scale-105">
                     Quero voltar a confiar no meu corpo
                 </a>
+            </div>
+             <!-- Scroll Down Arrow Separator -->
+            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-10">
+                <div class="bg-white p-3 rounded-full shadow-lg border border-slate-200/80">
+                    <svg class="w-8 h-8 text-[#D16624]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
             </div>
         </section>
 
@@ -348,7 +451,7 @@
                     <div class="accordion-item border-b border-slate-200">
                         <button class="accordion-header w-full flex justify-between items-center py-5 text-left">
                             <span class="text-lg font-semibold text-slate-800">Como funciona o ReConecte na prática?</span>
-                            <span class="accordion-icon text-blue-600">
+                            <span class="accordion-icon text-[#D16624]">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" /></svg>
                             </span>
                         </button>
@@ -360,7 +463,7 @@
                     <div class="accordion-item border-b border-slate-200">
                         <button class="accordion-header w-full flex justify-between items-center py-5 text-left">
                             <span class="text-lg font-semibold text-slate-800">É só mais uma dieta?</span>
-                             <span class="accordion-icon text-blue-600">
+                             <span class="accordion-icon text-[#D16624]">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" /></svg>
                             </span>
                         </button>
@@ -372,7 +475,7 @@
                     <div class="accordion-item border-b border-slate-200">
                         <button class="accordion-header w-full flex justify-between items-center py-5 text-left">
                             <span class="text-lg font-semibold text-slate-800">Serve para quem tem SII, SIBO, refluxo ou intolerâncias?</span>
-                             <span class="accordion-icon text-blue-600">
+                             <span class="accordion-icon text-[#D16624]">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" /></svg>
                             </span>
                         </button>
@@ -387,6 +490,50 @@
                      <a href="https://wa.me/5511980774485?text=Oi%2C%20quero%20falar%20do%20reconecte." class="mt-6 inline-block bg-emerald-600 text-white font-semibold px-8 py-4 rounded-lg shadow-md hover:bg-emerald-700 transition-all duration-300 transform hover:scale-105">
                         Falar no WhatsApp
                     </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Gemini API Feature Section -->
+        <section id="gemini-quiz-section" class="py-20 lg:py-28 bg-slate-50 relative">
+            <div class="container mx-auto px-6 max-w-3xl text-center">
+                <div class="fade-in-section">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-slate-900">✨ Descubra se o ReConecte é pra você</h2>
+                    <p class="mt-4 text-lg text-slate-600">Responda a 3 perguntas rápidas para receber uma análise personalizada e descobrir como o nosso programa pode te ajudar.</p>
+                    <form id="quiz-form" class="mt-8 text-left space-y-6">
+                        <div>
+                            <label for="symptom" class="block text-sm font-medium text-slate-700">1. Qual é o sintoma que mais te incomoda no seu dia a dia?</label>
+                            <input type="text" id="symptom" class="mt-1 block w-full px-4 py-3 border border-slate-300 rounded-md shadow-sm focus:outline-none focus:ring-[#D16624] focus:border-[#D16624]" placeholder="Ex: Inchaço, prisão de ventre, azia...">
+                        </div>
+                        <div>
+                            <label for="tried" class="block text-sm font-medium text-slate-700">2. O que você já tentou para resolver isso?</label>
+                            <input type="text" id="tried" class="mt-1 block w-full px-4 py-3 border border-slate-300 rounded-md shadow-sm focus:outline-none focus:ring-[#D16624] focus:border-[#D16624]" placeholder="Ex: Dietas, chás, remédios...">
+                        </div>
+                        <div>
+                            <label for="feeling" class="block text-sm font-medium text-slate-700">3. Como você se sentiria se esse sintoma evaporasse da sua vida?</label>
+                            <input type="text" id="feeling" class="mt-1 block w-full px-4 py-3 border border-slate-300 rounded-md shadow-sm focus:outline-none focus:ring-[#D16624] focus:border-[#D16624]" placeholder="Ex: Leve, livre, com mais energia...">
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="bg-[#D16624] text-white font-semibold px-8 py-4 rounded-lg shadow-lg hover:bg-[#b8561f] transition-all duration-300 transform hover:scale-105">
+                                Analisar minhas respostas
+                            </button>
+                        </div>
+                    </form>
+                    <div id="quiz-result" class="hidden mt-8 text-left">
+                        <div id="loader" class="flex justify-center items-center py-8">
+                           <div class="loader"></div>
+                        </div>
+                        <div id="result-content" class="hidden bg-white p-6 rounded-lg border border-slate-200 shadow-sm">
+                             <h3 class="font-bold text-lg text-slate-800">Uma mensagem para você:</h3>
+                             <div id="gemini-response" class="mt-4 text-slate-700 space-y-3"></div>
+                             <div class="text-center mt-6">
+                                 <a href="#oferta" class="inline-block bg-emerald-600 text-white font-semibold px-6 py-3 rounded-lg shadow-md hover:bg-emerald-700 transition-all">Gostei, quero saber mais!</a>
+                             </div>
+                        </div>
+                         <div id="error-message" class="hidden bg-red-100 p-4 rounded-lg border border-red-300 text-red-800">
+                            <p>Ocorreu um erro ao gerar sua análise. Por favor, tente novamente mais tarde.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -441,33 +588,50 @@
         const totalSlides = slides.length;
         
         function updateSliderPosition() {
+            if (!slider) return;
             const isMobile = window.innerWidth < 768;
-            const slidesPerView = isMobile ? 1 : 2;
+            const slidesPerView = isMobile ? 1 : (window.innerWidth < 1024 ? 2 : 3);
+            const maxIndex = totalSlides - slidesPerView;
+
+            if (currentIndex > maxIndex) {
+                currentIndex = maxIndex;
+            }
+            if (currentIndex < 0) {
+                currentIndex = 0;
+            }
+
             const slideWidth = 100 / slidesPerView;
-            slider.style.transform = `translateX(-${currentIndex * slideWidth}%)`;
+            slider.style.transform = `translateX(-${currentIndex * (100 / totalSlides)}%)`;
         }
 
-        nextBtn.addEventListener('click', () => {
-            const isMobile = window.innerWidth < 768;
-            const maxIndex = isMobile ? totalSlides - 1 : Math.ceil(totalSlides / 2) - 1;
-             if (currentIndex < maxIndex) {
-                currentIndex++;
-            } else {
-                currentIndex = 0; // Loop back to start
-            }
-            updateSliderPosition();
-        });
+        if(prevBtn && nextBtn) {
+            nextBtn.addEventListener('click', () => {
+                const isMobile = window.innerWidth < 768;
+                const slidesPerView = isMobile ? 1 : (window.innerWidth < 1024 ? 2 : 3);
+                const maxIndex = totalSlides - slidesPerView;
 
-        prevBtn.addEventListener('click', () => {
-            const isMobile = window.innerWidth < 768;
-            const maxIndex = isMobile ? totalSlides - 1 : Math.ceil(totalSlides / 2) - 1;
-            if (currentIndex > 0) {
-                currentIndex--;
-            } else {
-                currentIndex = maxIndex; // Loop back to end
-            }
-            updateSliderPosition();
-        });
+                if (currentIndex < maxIndex) {
+                    currentIndex++;
+                } else {
+                    currentIndex = 0; // Loop
+                }
+                updateSliderPosition();
+            });
+
+            prevBtn.addEventListener('click', () => {
+                const isMobile = window.innerWidth < 768;
+                const slidesPerView = isMobile ? 1 : (window.innerWidth < 1024 ? 2 : 3);
+                const maxIndex = totalSlides - slidesPerView;
+
+                if (currentIndex > 0) {
+                    currentIndex--;
+                } else {
+                    currentIndex = maxIndex; // Loop
+                }
+                updateSliderPosition();
+            });
+        }
+
 
         window.addEventListener('resize', () => {
             currentIndex = 0; // Reset on resize
@@ -512,6 +676,96 @@
             observer.observe(section);
         });
 
+        // --- Gemini API Quiz ---
+        const quizForm = document.getElementById('quiz-form');
+        const quizResult = document.getElementById('quiz-result');
+        const loader = document.getElementById('loader');
+        const resultContent = document.getElementById('result-content');
+        const geminiResponseContainer = document.getElementById('gemini-response');
+        const errorMessage = document.getElementById('error-message');
+
+        if(quizForm){
+            quizForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                
+                const symptom = document.getElementById('symptom').value;
+                const tried = document.getElementById('tried').value;
+                const feeling = document.getElementById('feeling').value;
+
+                if (!symptom || !tried || !feeling) {
+                    alert('Por favor, preencha todos os campos.');
+                    return;
+                }
+
+                // Show loader and hide form
+                quizResult.classList.remove('hidden');
+                loader.classList.remove('hidden');
+                resultContent.classList.add('hidden');
+                errorMessage.classList.add('hidden');
+
+                const apiKey = "";
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+                const systemPrompt = `Aja como a psiquiatra e escritora Ana Beatriz Barbosa, mas no papel da nutricionista funcional Vanessa Pimentel. Seu tom é didático, direto e busca a causa-raiz dos comportamentos e sintomas. Você conecta o cérebro e as emoções ao funcionamento do corpo.
+
+**Sua resposta deve ser um texto contínuo, sem marcadores, títulos ou cabeçalhos. Apenas o texto da sua análise, dividido em parágrafos curtos.**
+
+**Siga esta estrutura de pensamento:**
+1.  **Diagnóstico empático:** Comece de forma direta, como "Lendo o que você escreveu, fica claro para mim que sua questão não é apenas física." Valide a jornada da pessoa.
+2.  **Análise da Causa (Estilo ABB):** Use uma analogia para explicar a situação. Ex: "Pense no seu sintoma, o [sintoma], como um alarme tocando. As tentativas passadas com [o que já tentou] foram como desligar o alarme sem ver o que está causando o incêndio. É por isso que a frustração volta."
+3.  **Conecte o Desejo à Solução:** Mostre que o desejo dela é um sinal de saúde. "Esse seu desejo de se sentir [sentimento desejado] não é um sonho distante, é a sua mente e seu corpo pedindo para voltar ao estado de equilíbrio natural."
+4.  **Apresente o Caminho (Não a Venda):** "O programa ReConecte foi pensado exatamente para isso: para sermos detetives da sua saúde, investigando as causas e não apenas silenciando os sintomas."
+5.  **CTA Sutil e de Empoderamento:** "Se faz sentido para você parar de lutar contra o seu corpo e começar a entendê-lo, talvez a nossa conversa seja o primeiro passo."
+
+Use parágrafos curtos, linguagem assertiva e foco em dar clareza à pessoa. Responda em português do Brasil. **Lembre-se: não inclua os nomes das etapas ou qualquer tipo de marcador no texto final.**`;
+                
+                const userQuery = `Aqui estão as minhas respostas: 1. Sintoma principal: ${symptom}. 2. Já tentei: ${tried}. 3. Quero sentir-me: ${feeling}. Com base nisto, explique como o programa ReConecte foi desenhado para alguém como eu.`;
+
+                const payload = {
+                    contents: [{ parts: [{ text: userQuery }] }],
+                    systemInstruction: {
+                        parts: [{ text: systemPrompt }]
+                    },
+                };
+
+                try {
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (!response.ok) {
+                        throw new Error('HTTP error! status: ' + response.status);
+                    }
+
+                    const result = await response.json();
+                    const candidate = result.candidates?.[0];
+
+                    if (candidate && candidate.content?.parts?.[0]?.text) {
+                        // Clear previous response
+                        geminiResponseContainer.innerHTML = '';
+                        // Split the response by newlines and create a p for each
+                        const paragraphs = candidate.content.parts[0].text.split('\n').filter(p => p.trim() !== '');
+                        paragraphs.forEach(pText => {
+                            const p = document.createElement('p');
+                            p.textContent = pText;
+                            geminiResponseContainer.appendChild(p);
+                        });
+
+                        loader.classList.add('hidden');
+                        resultContent.classList.remove('hidden');
+                    } else {
+                        throw new Error('Resposta da API inválida.');
+                    }
+
+                } catch (error) {
+                    console.error("Erro ao chamar a API do Gemini:", error);
+                    loader.classList.add('hidden');
+                    errorMessage.classList.remove('hidden');
+                }
+            });
+        }
     });
     </script>
 
