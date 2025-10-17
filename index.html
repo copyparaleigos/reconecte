@@ -483,6 +483,54 @@
                             <p class="pb-5 text-slate-600">Sim, o programa é ideal para mulheres (35-50 anos) com inchaço, constipação e condições já diagnosticadas como SII, SIBO, gastrite, refluxo ou intolerâncias alimentares.</p>
                         </div>
                     </div>
+                    <!-- New FAQ Item 4 -->
+                    <div class="accordion-item border-b border-slate-200">
+                        <button class="accordion-header w-full flex justify-between items-center py-5 text-left">
+                            <span class="text-lg font-semibold text-slate-800">Qual a diferença do ReConecte para outros acompanhamentos que já tentei?</span>
+                            <span class="accordion-icon text-[#D16624]">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" /></svg>
+                            </span>
+                        </button>
+                        <div class="accordion-content overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+                            <p class="pb-5 text-slate-600">A grande diferença do ReConecte está na profundidade e na continuidade. Não é uma consulta única onde você recebe um plano e "tenta a sorte" sozinha. É um acompanhamento próximo de 6 meses via WhatsApp, onde estamos juntas para investigar a causa real dos seus sintomas, ajustar o que for preciso e garantir que a mudança seja real e duradoura na sua rotina. O foco não é apenas "passar uma dieta", mas sim fazer o seu corpo voltar a trabalhar a seu favor.</p>
+                        </div>
+                    </div>
+                    <!-- New FAQ Item 5 -->
+                    <div class="accordion-item border-b border-slate-200">
+                        <button class="accordion-header w-full flex justify-between items-center py-5 text-left">
+                            <span class="text-lg font-semibold text-slate-800">O plano alimentar é muito restritivo ou difícil de seguir na rotina?</span>
+                            <span class="accordion-icon text-[#D16624]">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" /></svg>
+                            </span>
+                        </button>
+                        <div class="accordion-content overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+                            <p class="pb-5 text-slate-600">A minha filosofia é que a nutrição precisa de caber na vida real, e não o contrário. O plano alimentar é 100% personalizado para a sua rotina, os seus gostos e o tempo que você tem. Não trabalho com radicalismos ou fórmulas prontas. O objetivo é que você faça as pazes com a comida e aprenda a nutrir o seu corpo de forma leve e sem sofrimento, para que os resultados durem para sempre.</p>
+                        </div>
+                    </div>
+                    <!-- New FAQ Item 6 -->
+                    <div class="accordion-item border-b border-slate-200">
+                        <button class="accordion-header w-full flex justify-between items-center py-5 text-left">
+                            <span class="text-lg font-semibold text-slate-800">Em quanto tempo posso esperar sentir os primeiros resultados?</span>
+                            <span class="accordion-icon text-[#D16624]">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" /></svg>
+                            </span>
+                        </button>
+                        <div class="accordion-content overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+                            <p class="pb-5 text-slate-600">Cada corpo é único, mas muitas das minhas pacientes relatam sentir um alívio significativo nos primeiros 10 a 15 dias, principalmente na redução do inchaço e na melhoria da digestão. No entanto, o ReConecte é um programa pensado para resultados profundos e sustentáveis. A verdadeira transformação, onde você recupera a sua energia e a confiança no seu corpo, é construída passo a passo ao longo dos nossos 6 meses de acompanhamento. Mas, te adianto que você já sente algumas melhorias em alguns dias.</p>
+                        </div>
+                    </div>
+                    <!-- New FAQ Item 7 -->
+                    <div class="accordion-item border-b border-slate-200">
+                        <button class="accordion-header w-full flex justify-between items-center py-5 text-left">
+                            <span class="text-lg font-semibold text-slate-800">Como funciona o processo de reembolso pelo plano de saúde?</span>
+                            <span class="accordion-icon text-[#D16624]">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" /></svg>
+                            </span>
+                        </button>
+                        <div class="accordion-content overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+                            <p class="pb-5 text-slate-600">É um processo bastante simples. Após cada consulta, eu emito um recibo detalhado com todas as informações necessárias (como o meu registo profissional e a descrição do serviço). Depois submeta esse recibo à sua operadora do plano de saúde para solicitar o reembolso. A maioria dos planos oferece essa cobertura para consultas de nutrição, mas recomendo que confirme os detalhes e valores diretamente com a sua operadora.</p>
+                        </div>
+                    </div>
                 </div>
                  <div class="text-center mt-12 fade-in-section">
                     <h3 class="text-xl font-semibold text-slate-900">Ainda tem alguma dúvida?</h3>
@@ -556,6 +604,13 @@
     <script>
     document.addEventListener('DOMContentLoaded', function () {
         
+        // --- INSTRUÇÃO IMPORTANTE ---
+        // Para a funcionalidade "Descubra se o ReConecte é pra você" funcionar
+        // no seu site publicado, você precisa de uma chave de API do Google AI Studio.
+        // 1. Crie sua chave de graça em: https://aistudio.google.com/app/apikey
+        // 2. Cole a sua chave entre as aspas da constante GEMINI_API_KEY abaixo.
+        const GEMINI_API_KEY = "AIzaSyBiXGGjA2PdpSWh_ADvg4HCmdEeB_5mUyA"; 
+
         // --- Navbar Shadow on Scroll ---
         const navbar = document.getElementById('navbar');
         window.addEventListener('scroll', () => {
@@ -591,7 +646,8 @@
             if (!slider) return;
             const isMobile = window.innerWidth < 768;
             const slidesPerView = isMobile ? 1 : (window.innerWidth < 1024 ? 2 : 3);
-            const maxIndex = totalSlides - slidesPerView;
+            let maxIndex = totalSlides - slidesPerView;
+            if (maxIndex < 0) maxIndex = 0;
 
             if (currentIndex > maxIndex) {
                 currentIndex = maxIndex;
@@ -600,8 +656,8 @@
                 currentIndex = 0;
             }
 
-            const slideWidth = 100 / slidesPerView;
-            slider.style.transform = `translateX(-${currentIndex * (100 / totalSlides)}%)`;
+            const slideWidth = 100 / totalSlides;
+            slider.style.transform = `translateX(-${currentIndex * slideWidth}%)`;
         }
 
         if(prevBtn && nextBtn) {
@@ -609,6 +665,7 @@
                 const isMobile = window.innerWidth < 768;
                 const slidesPerView = isMobile ? 1 : (window.innerWidth < 1024 ? 2 : 3);
                 const maxIndex = totalSlides - slidesPerView;
+                if (maxIndex < 0) maxIndex = 0;
 
                 if (currentIndex < maxIndex) {
                     currentIndex++;
@@ -619,9 +676,10 @@
             });
 
             prevBtn.addEventListener('click', () => {
-                const isMobile = window.innerWidth < 768;
+                 const isMobile = window.innerWidth < 768;
                 const slidesPerView = isMobile ? 1 : (window.innerWidth < 1024 ? 2 : 3);
                 const maxIndex = totalSlides - slidesPerView;
+                if (maxIndex < 0) maxIndex = 0;
 
                 if (currentIndex > 0) {
                     currentIndex--;
@@ -703,8 +761,7 @@
                 resultContent.classList.add('hidden');
                 errorMessage.classList.add('hidden');
 
-                const apiKey = "";
-                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${GEMINI_API_KEY}`;
 
                 const systemPrompt = `Aja como a psiquiatra e escritora Ana Beatriz Barbosa, mas no papel da nutricionista funcional Vanessa Pimentel. Seu tom é didático, direto e busca a causa-raiz dos comportamentos e sintomas. Você conecta o cérebro e as emoções ao funcionamento do corpo.
 
@@ -771,8 +828,6 @@ Use parágrafos curtos, linguagem assertiva e foco em dar clareza à pessoa. Res
 
 </body>
 </html>
-
-
 
 
 
