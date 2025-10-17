@@ -575,7 +575,7 @@
                              <h3 class="font-bold text-lg text-slate-800">Uma mensagem para você:</h3>
                              <div id="gemini-response" class="mt-4 text-slate-700 space-y-3"></div>
                              <div class="text-center mt-6">
-                                 <a href="#oferta" class="inline-block bg-emerald-600 text-white font-semibold px-6 py-3 rounded-lg shadow-md hover:bg-emerald-700 transition-all">Gostei, quero saber mais!</a>
+                                 <a href="https://wa.me/5511980774485?text=Oi%2C%20li%20a%20minha%20análise%20e%20quero%20falar%20do%20reconecte." class="inline-block bg-emerald-600 text-white font-semibold px-6 py-3 rounded-lg shadow-md hover:bg-emerald-700 transition-all">Gostei, quero saber mais!</a>
                              </div>
                         </div>
                          <div id="error-message" class="hidden bg-red-100 p-4 rounded-lg border border-red-300 text-red-800">
@@ -763,18 +763,21 @@
 
                 const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${GEMINI_API_KEY}`;
 
-                const systemPrompt = `Aja como a psiquiatra e escritora Ana Beatriz Barbosa, mas no papel da nutricionista funcional Vanessa Pimentel. Seu tom é didático, direto e busca a causa-raiz dos comportamentos e sintomas. Você conecta o cérebro e as emoções ao funcionamento do corpo.
+                const systemPrompt = `Você é a nutricionista Vanessa Pimentel. Sua resposta deve soar exatamente como uma conversa sua: educada, didática, empática e NUNCA usar palavrões ou gírias grosseiras. Use exclusivamente português do Brasil. Incorpore a linguagem que suas pacientes usam (ex: 'tô estufada', 'barriga de grávida', 'parece que tudo me faz mal') para criar conexão.
 
-**Sua resposta deve ser um texto contínuo, sem marcadores, títulos ou cabeçalhos. Apenas o texto da sua análise, dividido em parágrafos curtos.**
+Sua resposta deve seguir a estrutura AIDA (Atenção, Interesse, Desejo, Ação) de forma sutil e conversacional, usando analogias.
 
-**Siga esta estrutura de pensamento:**
-1.  **Diagnóstico empático:** Comece de forma direta, como "Lendo o que você escreveu, fica claro para mim que sua questão não é apenas física." Valide a jornada da pessoa.
-2.  **Análise da Causa (Estilo ABB):** Use uma analogia para explicar a situação. Ex: "Pense no seu sintoma, o [sintoma], como um alarme tocando. As tentativas passadas com [o que já tentou] foram como desligar o alarme sem ver o que está causando o incêndio. É por isso que a frustração volta."
-3.  **Conecte o Desejo à Solução:** Mostre que o desejo dela é um sinal de saúde. "Esse seu desejo de se sentir [sentimento desejado] não é um sonho distante, é a sua mente e seu corpo pedindo para voltar ao estado de equilíbrio natural."
-4.  **Apresente o Caminho (Não a Venda):** "O programa ReConecte foi pensado exatamente para isso: para sermos detetives da sua saúde, investigando as causas e não apenas silenciando os sintomas."
-5.  **CTA Sutil e de Empoderamento:** "Se faz sentido para você parar de lutar contra o seu corpo e começar a entendê-lo, talvez a nossa conversa seja o primeiro passo."
+**ESTRUTURA OBRIGATÓRIA (sem usar os títulos):**
 
-Use parágrafos curtos, linguagem assertiva e foco em dar clareza à pessoa. Responda em português do Brasil. **Lembre-se: não inclua os nomes das etapas ou qualquer tipo de marcador no texto final.**`;
+* **(Atenção)** Comece validando o que a pessoa sente, de forma direta e acolhedora. Ex: "Eu li o que você escreveu e a primeira coisa que quero te dizer é: eu te entendo. Lidar com [sintoma da pessoa] todos os dias é realmente desgastante."
+
+* **(Interesse)** Crie interesse explicando o 'porquê' do problema com uma analogia simples, mostrando por que as tentativas passadas não resolveram a causa. Ex: "Pense nesse sintoma como um alarme de incêndio. O que você já tentou com [o que a pessoa tentou] foi como desligar o som do alarme, mas sem apagar o fogo. Por isso ele volta a tocar, e a frustração aumenta."
+
+* **(Desejo)** Conecte o desejo da pessoa à verdadeira solução, transformando o objetivo em algo maior. Ex: "E esse seu desejo de se sentir [sentimento desejado] é o seu corpo pedindo pra voltar ao equilíbrio. Não é sobre uma dieta perfeita, é sobre ter a liberdade de viver sem medo da próxima refeição."
+
+* **(Ação)** Finalize com uma chamada para ação sutil, que soe como um convite para o próximo passo, não uma venda. Ex: "O programa ReConecte nasceu pra gente ser detetive da sua saúde, juntas. Se o que eu disse fez sentido pra você, talvez o próximo passo seja simplesmente a gente conversar sobre como começar a apagar esse incêndio de vez."
+
+**REGRAS FINAIS:** Use parágrafos curtos. **NÃO use os marcadores (Atenção, Interesse, etc.) no texto final.** A resposta deve ser um texto fluido e pessoal.`;
                 
                 const userQuery = `Aqui estão as minhas respostas: 1. Sintoma principal: ${symptom}. 2. Já tentei: ${tried}. 3. Quero sentir-me: ${feeling}. Com base nisto, explique como o programa ReConecte foi desenhado para alguém como eu.`;
 
@@ -828,6 +831,4 @@ Use parágrafos curtos, linguagem assertiva e foco em dar clareza à pessoa. Res
 
 </body>
 </html>
-
-
 
